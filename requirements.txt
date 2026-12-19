@@ -1,0 +1,10 @@
+# Pi0AudioBook Python dependencies, floors at latest stable 2026-12-19.
+# Dependabot keeps these moving. On the Pi these may also come from
+# apt; this file is the tracked record of what the scripts import.
+beautifulsoup4>=4.15.0
+google-cloud-texttospeech>=2.38.0
+gpiozero>=2.0.1
+pigpio>=1.78
+python-mpd2>=3.1.1
+pyalsaaudio>=0.11.0
+evdev>=2.0.0
